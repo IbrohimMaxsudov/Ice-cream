@@ -1,0 +1,781 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Hind+Madurai:wght@300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.roboto{
+  font-family: "Roboto";
+}
+
+*{
+    padding: 0px 0px;
+    margin: auto 0 auto 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style-type: none;
+}
+
+.navbar{
+    width: 1075px;
+    height: 79px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.continer{
+    width: 1500px;
+    margin: 0 auto;
+    padding: 0px 0px;
+
+}
+
+.bir{
+    background-color: rgba(248, 237, 240, 1);
+}
+
+.nav_ul{
+    font-family: "Roboto";
+    width: 1125px;
+    height: 55px;
+    display: flex;
+    margin-left: 195px;
+    margin-top: 0px;
+    list-style-type: none;
+}
+
+.nav_li_icon{
+width: 60px;
+height: 60px;
+margin-right: 220px;
+    margin-top: 20px;
+
+}
+
+.nal_li{
+font-weight: 700;
+color: rgba(21, 1, 1, 1);
+font-size: 15px;
+margin-top: 34px;
+margin-left: 40px;
+}
+
+.nal_li_1{
+    font-weight: 700;
+    font-size: 14px;
+    color: #D23166;
+    margin-top: 35px;
+    margin-left: 30px;
+}
+
+.nav_li_button{
+    width: 165px;
+    height: 49px;
+    border: none;
+    background-color: #D23166;
+    color: aliceblue;
+    border-radius: 5px;
+    margin-left: 180px;
+    margin-top: 20px;
+    font-family: Hind Madurai;
+font-weight: 700;
+font-size: 16px;
+}
+
+.main{
+    display: flex;
+    margin-top: 60px;
+}
+
+.main_title{
+    margin-left: 204px;
+    width: 650px;
+    margin-top: 200px;
+}
+
+.main_s_p1{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 14px;
+margin-top: -90px;
+}
+
+.main_s_h1{
+    font-family: Fredoka;
+font-weight: 900;
+font-size: 57.33px;
+margin-bottom: 30px;
+}
+
+.main_s_p2{
+    font-family: Hind Madurai;
+font-weight: 400;
+font-size: 18px;
+margin-bottom: 50px;
+}
+
+.main_s_button{
+        width: 165px;
+    height: 49px;
+    border: none;
+    background-color: #D23166;
+    color: aliceblue;
+    border-radius: 5px;
+
+    font-family: Hind Madurai;
+font-weight: 700;
+font-size: 16px;
+}
+
+.main_s_img{
+    width: 680px;
+    margin-left: -140px;
+}
+
+.card{
+    width: 250px;
+    height: 200px;
+    border: 1px solid rgba(128, 128, 128, 0.055);
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    margin-left: 190px;
+    border-radius: 7px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.card_img{
+   margin-left: 100px;
+   margin-top: 20px;
+}
+.card_h3{
+        font-family: "Hind Madurai", sans-serif;
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.card_p{
+        font-family: "Hind Madurai", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+width: 198px;
+text-align: center;
+color: #000000d1;
+align-items: center;
+justify-content: center;
+margin-left: 25px;
+margin-top: 5px;
+}
+.cards{
+    display: flex;
+    gap: 50px;
+}
+.card1{
+    width: 250px;
+    height: 200px;
+    border: 1px solid rgba(128, 128, 128, 0.055);
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    border-radius: 7px;
+    margin-top: 50px;
+}
+
+.main_1{
+    display: flex;
+    background-color: rgba(248, 237, 240, 1);
+    height: 544px;
+}
+
+.main_1_title{
+    margin-left: 204px;
+    width: 650px;
+    margin-top: 180px;
+}
+
+.main_s1_h1{
+font-family: "Roboto";
+font-weight: 600;
+font-size: 57.33px;
+margin-bottom: 30px;
+margin-top: -60px;
+}
+
+.main_s1_p2{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+}
+
+.main_s1_img{
+    margin-top: -50px;
+}
+
+.main_s1_button{
+    width: 165px;
+    height: 49px;
+    border: none;
+    background-color: #D23166;
+    color: aliceblue;
+    border-radius: 5px;
+    font-family: Hind Madurai;
+font-weight: 700;
+font-size: 16px;
+margin-top: 30px;
+}    
+
+.paragraf{
+    font-family: Hind Madurai;
+font-weight: 600;
+font-size: 44.2px;
+margin-left: 435px;
+}
+
+.nav_ul_1{
+    display: flex;
+    gap: 40px;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+
+.nal_li_2_1{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 18px;
+  text-decoration: underline solid #D23166;
+}
+
+.nal_li_2{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 18px;
+color: rgba(17, 16, 16, 0.714);
+}
+
+.Ikki{
+    width: 1110px;
+height: 1500px;
+/* border: 1px solid black; */
+margin-left: 200px;
+margin-top: 110px;
+}
+
+.product_card_1{
+    display: flex;
+    margin-top: 40px;
+    gap: 90px;
+    margin-bottom: 10px;
+}
+
+.product_img_1{
+    width: 540px;
+height: 415px;
+border-radius: 10px;
+}
+
+.product_title_1{
+    width: 454px;
+height: 234px;
+/* border: 1px solid black; */
+margin-top: 60px;
+}
+
+.product_1_h1{
+font-family: Hind Madurai;
+font-weight: 700;
+font-size: 26px;
+}
+
+.product_1_p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+color: rgba(17, 16, 16, 0.714);
+margin-top: 15px;
+}
+
+.product_1_p1{
+    display: flex;
+    gap: 5px;
+    margin-top: 30px;
+}
+
+.product_1_cash1{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 26px;
+}
+
+.product_1_cash2{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 20px;
+color: rgba(17, 16, 16, 0.714);
+}
+
+.product_button_1{
+    width: 165px;
+    height: 49px;
+    border: none;
+    background-color: #D23166;
+    color: aliceblue;
+    border-radius: 5px;
+    margin-top: 11px;
+    font-family: Roboto;
+font-weight: 700;
+font-size: 16px;
+}
+
+
+
+.product_card_2{
+    display: flex;
+    margin-top: 40px;
+    gap: 90px;
+    margin-left: 30px;
+    /* margin-bottom: 10px; */
+}
+
+.product_img_2{
+    width: 540px;
+height: 415px;
+border-radius: 10px;
+}
+
+.product_title_2{
+width: 444px;
+height: 234px;
+/* border: 1px solid black; */
+margin-top: 90px;
+}
+
+.product_2_h1{
+font-family: Hind Madurai;
+font-weight: 700;
+font-size: 26px;
+text-align: right;
+
+}
+
+.product_2_p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+color: rgba(17, 16, 16, 0.714);
+margin-top: 15px;
+text-align: right;
+
+}
+
+.product_2_p1{
+    display: flex;
+    gap: 5px;
+    margin-top: 29px;
+    
+}
+
+.product_2_cash1{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 26px;
+margin-left: 318px;
+}
+
+.product_2_cash2{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 20px;
+color: rgba(17, 16, 16, 0.714);
+}
+
+.product_button_2{
+    width: 165px;
+    height: 49px;
+    border: none;
+    background-color: #D23166;
+    color: aliceblue;
+    border-radius: 5px;
+    margin-top: 11px;
+    font-family: Roboto;
+font-weight: 700;
+font-size: 16px;
+margin-left: 279px;
+}
+
+
+
+.product_card_3{
+    display: flex;
+    margin-top: 40px;
+    gap: 90px;
+    /* margin-bottom: 10px; */
+}
+
+.product_img_3{
+    width: 540px;
+height: 415px;
+border-radius: 10px;
+}
+
+.product_title_3{
+    width: 454px;
+height: 234px;
+/* border: 1px solid black; */
+margin-top: 80px;
+}
+
+.product_3_h1{
+font-family: Hind Madurai;
+font-weight: 700;
+font-size: 26px;
+}
+
+.product_3_p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+color: rgba(17, 16, 16, 0.714);
+margin-top: 15px;
+}
+
+.product_3_p1{
+    display: flex;
+    gap: 5px;
+    margin-top: 30px;
+}
+
+.product_3_cash1{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 26px;
+}
+
+.product_3_cash2{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 20px;
+color: rgba(17, 16, 16, 0.714);
+}
+
+.product_button_3{
+    width: 165px;
+    height: 49px;
+    border: none;
+    background-color: #D23166;
+    color: aliceblue;
+    border-radius: 5px;
+    margin-top: 11px;
+    font-family: Roboto;
+font-weight: 700;
+font-size: 16px;
+}
+
+
+
+.product_card_4{
+    display: flex;
+    gap: 190px;
+    margin-bottom: 180px;
+}
+
+.product_nav_4{
+    display: flex;
+    gap: 15px;
+}
+
+.product_img_4{
+    margin-top: 140px;
+}
+
+.product_title_4{
+    margin-left: 200px;
+    margin-top: 220px;
+}
+
+.product_4_h1{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 24px;
+}
+
+.product_4_h2{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 12px;
+}
+
+.product_4_p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+color: rgba(17, 16, 16, 0.714);
+}
+
+.product_navbar_4{
+    display: flex;
+    margin-top: 50px;
+    gap: 10px;
+} 
+
+.product_4_k1{
+    margin-top: 50px;
+    margin-left: -60px;
+}
+
+.product_4_k{
+    margin-bottom: 40px;
+}
+
+.product_4_images{
+    display: flex;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.main_section_2{
+    width: 1500px;
+    height: 650px;
+    background-color: rgba(248, 237, 240, 1);
+    display: flex;
+    gap: 120px;
+}
+
+.main_section_2_img{
+    width: 310px;
+    margin-left: 180px;
+    margin-top: 60px;
+}
+
+.main_section_2_title{
+    margin-top: 90px;
+}
+
+.main_section_2_h1{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 44.2px;
+}
+
+.main_section_2_p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 18px;
+color: rgba(17, 16, 16, 0.714);
+margin-top: 20px;
+margin-bottom: 30px;
+}
+
+.img_and_p{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.main_section_2_title_p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 22px;
+margin-top: -5px;
+}
+
+.main_section_2_title_img1{
+    margin-left: -30px;
+}
+
+.main_section_2_apps{
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.play_market{
+    margin-left: -10px;
+}
+
+.title_section{
+    width: 1500px;
+    height: 565px;
+    /* border: 1px solid black; */
+}
+
+.title_section_title{
+    width: 637px;
+height: 344px;
+margin-left: 432px;
+margin-top: 150px;
+/* border: 1px solid black; */
+}
+
+.title_section_h1{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 44px;
+text-align: center;
+}
+
+.two_inputs{
+    display: flex;
+    gap: 27.5px;
+    margin-top: 50px;
+}
+
+.input_1{
+    width: 288px;
+height: 74px;
+border: 1px solid rgba(255, 163, 163, 1);
+border-radius: 5px;
+
+font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+/* text-align: 10px left; */
+}
+
+.input_main{
+    display: flex;
+    margin-top: 37px;
+}
+
+.input_big{
+    width: 620px;
+    height: 74px;
+    border: 1px solid rgba(255, 163, 163, 1);
+    border-radius: 5px;
+
+font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+}
+
+.input_button{
+    width: 134px;
+height: 74px;
+background-color: #D23166;
+border: none;
+border-radius: 5px;
+margin-left: -134px;
+
+font-family: Roboto;
+font-weight: 500;
+font-size: 20px;
+color: aliceblue;
+}
+
+.finaly_section{
+    width: 1500px;
+height: 380px;
+background: rgba(10, 8, 8, 1);
+display: flex;
+}
+
+.finaly_section_img{
+    margin-left: 200px;
+    margin-top: -10px;
+}
+
+.finaly_section_p{
+    margin-left: 205px;
+    margin-top: 7px;
+    font-family: Roboto;
+font-weight: 200;
+font-size: 12px;
+color: aliceblue;
+}
+
+.finaly_section_h1{
+    margin-left: 205px;
+    margin-top: 20px;
+    font-family: Roboto;
+font-weight: 500;
+font-size: 12px;
+color: aliceblue;
+}
+
+.finaly_section_img1{
+    margin-left: 205px;
+    margin-top: 10px;
+}
+
+.finaly_section_navbar{
+    margin-top: 140px;
+    margin-left: 80px;
+}
+
+.finaly_nav{
+    font-family: Roboto;
+font-weight: 200;
+font-size: 12px;
+margin-top: 10px;
+color: aliceblue;
+}
+
+.finaly_section_navbar1{
+    margin-top: 150px;
+    margin-left: 140px;
+}
+
+.finaly_nav1{
+    font-family: Roboto;
+font-weight: 200;
+font-size: 12px;
+margin-top: 10px;
+color: aliceblue;
+}
+
+.finaly_section_navbar2{
+    margin-top: 150px;
+    margin-left: 150px;
+}
+
+.finaly_nav2{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 16px;
+color: aliceblue;
+}
+
+.finaly_input{
+    display: flex;
+    margin-top: 20px;
+}
+
+.finaly_input_big{
+    width: 388px;
+height: 55px;
+border: 2px solid rgba(214, 67, 116, 1);
+border-radius: 5px;
+background-color: black;
+
+font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+color: aliceblue;
+}
+
+.finaly_input_button{
+    width: 125px;
+height: 55px;
+border-radius: 5px;
+border: none;
+background: rgba(210, 49, 102, 1);
+margin-left: -125px;
+
+font-family: Roboto;
+font-weight: 500;
+font-size: 20px;
+color: aliceblue;
+}
+
+.finaly_apps{
+    display: flex;
+    margin-top: 15px;
+    gap: 10px;
+}
